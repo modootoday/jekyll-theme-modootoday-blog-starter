@@ -4,5 +4,6 @@ columns:
     items:
       - {title: Blog, url: /}
       - {title: News, url: /news/}
+      - {title: Archive, url: /archive/}
       - {title: Feed, url: /feed.xml}
 copyright: © Example Blog
