@@ -16,6 +16,8 @@ modootoday:
   # Allow search engines to show full-size image previews on blog posts.
   robots:
     image_preview: large
+  # Emit IndieWeb Microformats2 h-entry / h-card semantic classes.
+  indieweb: true
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
   - {scope: {path: "", type: posts}, values: {layout: post}}
