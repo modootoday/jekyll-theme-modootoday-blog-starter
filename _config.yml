@@ -18,6 +18,7 @@ modootoday:
     image_preview: large
   # Emit IndieWeb Microformats2 h-entry / h-card semantic classes.
   indieweb: {enabled: true, h_card: true}
+  doc_reading_time: true
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
   - {scope: {path: "", type: posts}, values: {layout: post}}
