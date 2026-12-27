@@ -1,6 +1,6 @@
 # Example Blog
 
-A neutral example blog for jekyll-theme-modootoday.
+Notes and engineering essays on plain-Markdown publishing, strict web standards, and durable static sites.
 
 A blog starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 2.12.0. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
 
@@ -34,13 +34,13 @@ bundle exec jekyll serve
 | Feature | Setting |
 |---|---|
 | `preset` | `editorial` |
-| `csp` | `default` |
-| `schema.strict` | `off` |
+| `csp` | `strict` |
+| `schema.strict` | `on` |
 | `search` | `builtin` |
 | `pwa` | `off` |
-| `print` | `off` |
+| `print` | `on` |
 | `feeds` | `auto` |
-| `.well-known` | `off` |
+| `.well-known` | `included` |
 | `languages` | `en` |
 
 ## 5-minute launch checklist

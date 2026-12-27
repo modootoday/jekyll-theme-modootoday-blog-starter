@@ -1,5 +1,5 @@
 title: Example Blog
-description: A neutral example blog for jekyll-theme-modootoday.
+description: Notes and engineering essays on plain-Markdown publishing, strict web standards, and durable static sites.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v2.12.0
 plugins: [jekyll-remote-theme, jekyll-sitemap]
@@ -7,18 +7,38 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: editorial
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # Strict Content Security Policy defaults with zero inline script allowances.
+  csp: strict
+  # Promote nested schema.org JSON-LD validation problems to build errors.
+  schema:
+    strict: true
+  # Default social sharing card for pages without a page-level image.
+  og_image:
+    path: /assets/images/og.webp
+    alt: "Example Blog — Notes and engineering essays"
+    width: 1200
+    height: 630
   # Allow search engines to show full-size image previews on blog posts.
   robots:
     image_preview: large
   # Emit IndieWeb Microformats2 h-entry / h-card semantic classes.
   indieweb: {enabled: true, h_card: true}
+  # Enable the native dialog command palette for fast keyboard search.
+  search:
+    palette: true
+  # Enable clean print stylesheets and reader-friendly page output.
+  print: true
   doc_reading_time: true
+  link_preview: true
+  page_actions:
+    open_in: [claude, chatgpt]
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
   - {scope: {path: "", type: posts}, values: {layout: post}}
