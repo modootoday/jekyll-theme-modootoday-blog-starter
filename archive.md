@@ -7,4 +7,4 @@ sidebar: false
 ---
 # Archive
 
-Every post, grouped by the year it was published.
+Every essay and note published here, grouped by year from newest to oldest. For editorial principles and feed URLs, visit [about](/about/) or read the author profile for [Alex Kim](/authors/alex/).
