@@ -25,7 +25,7 @@ When you write a single file inside `_posts/`, the site generates four outputs t
 3. **Syndication entries** in both [RSS](/feed.xml) and [JSON Feed](/feed.json) with full descriptions and canonical URLs.
 4. **Search and discovery metadata** covering `search.json`, `sitemap.xml`, `llms.txt`, and `llms-full.txt`.
 
-![Four-stage plain-Markdown publishing pipeline showing Author, Build, Verify, and Publish stages]({{ '/assets/images/publishing-pipeline.svg' | relative_url }}){: width="880" height="310"}
+![Four-stage plain-Markdown publishing pipeline showing Author, Build, Verify, and Publish stages](../../../../../assets/images/publishing-pipeline.svg)
 
 ## Front matter that pulls its weight
 
