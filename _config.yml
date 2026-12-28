@@ -35,6 +35,10 @@ modootoday:
     palette: true
   # Enable clean print stylesheets and reader-friendly page output.
   print: true
+  # Opt-in click-to-load Bluesky comments (zero network requests on initial load).
+  comments:
+    provider: bluesky
+    bluesky_handle: example.bsky.social
   doc_reading_time: true
   link_preview: true
   page_actions:

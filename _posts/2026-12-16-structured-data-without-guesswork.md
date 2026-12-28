@@ -2,6 +2,7 @@
 title: Structured data without guesswork
 date: 2026-12-16
 author: alex
+comments_url: https://bsky.app/profile/example.bsky.social/post/3l7example12345
 categories: [notes]
 tags: [schema, indieweb, metadata]
 description: "Combining strict schema.org JSON-LD validation with IndieWeb microformats2 so every essay carries reliable author, date, and source metadata."
