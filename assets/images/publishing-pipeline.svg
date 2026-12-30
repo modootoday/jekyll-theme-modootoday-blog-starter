@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="title desc">
+<svg text-rendering="geometricPrecision" xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="title desc">
   <title id="title">Plain-Markdown publishing pipeline</title>
   <desc id="desc">Four-stage static publishing pipeline from Markdown source through Jekyll build and verification checks to GitHub Pages deployment.</desc>
   <rect x="1" y="1" width="878" height="308" rx="14" fill="#faf7f2" stroke="#e4ddd2" stroke-width="2"/>
-  <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#c85a4e">EDITORIAL PUBLISHING PIPELINE</text>
+  <text x="40" y="46" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#c85a4e">EDITORIAL PUBLISHING PIPELINE</text>
   <text x="40" y="72" font-family="Georgia, Liberation Serif, serif" font-size="22" font-weight="700" fill="#1e2236">From plain Markdown to verified static pages</text>
 
   <g>
     <rect x="40" y="102" width="176" height="136" rx="10" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.5"/>
     <rect x="40" y="102" width="176" height="6" rx="3" fill="#f07167"/>
-    <text x="58" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c85a4e">01  AUTHOR</text>
+    <text x="58" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#c85a4e">01  AUTHOR</text>
     <text x="58" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e2236">Markdown source</text>
     <text x="58" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">_posts/*.md essays</text>
     <text x="58" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">YAML front matter</text>
@@ -23,7 +23,7 @@
   <g>
     <rect x="250" y="102" width="176" height="136" rx="10" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.5"/>
     <rect x="250" y="102" width="176" height="6" rx="3" fill="#6f73d8"/>
-    <text x="268" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#4f53b5">02  BUILD</text>
+    <text x="268" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#4f53b5">02  BUILD</text>
     <text x="268" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e2236">Static site build</text>
     <text x="268" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">Jekyll editorial preset</text>
     <text x="268" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">RSS and JSON feeds</text>
@@ -38,7 +38,7 @@
   <g>
     <rect x="460" y="102" width="176" height="136" rx="10" fill="#ffffff" stroke="#d9d1c5" stroke-width="1.5"/>
     <rect x="460" y="102" width="176" height="6" rx="3" fill="#3d4470"/>
-    <text x="478" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#3d4470">03  VERIFY</text>
+    <text x="478" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#3d4470">03  VERIFY</text>
     <text x="478" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e2236">Automated checks</text>
     <text x="478" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">Strict CSP and schema</text>
     <text x="478" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#4f546b">Markdown twin parity</text>
@@ -53,7 +53,7 @@
   <g>
     <rect x="670" y="102" width="170" height="136" rx="10" fill="#1e2236" stroke="#1e2236" stroke-width="1.5"/>
     <rect x="670" y="102" width="170" height="6" rx="3" fill="#f7b094"/>
-    <text x="688" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#f7b094">04  PUBLISH</text>
+    <text x="688" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#f7b094">04  PUBLISH</text>
     <text x="688" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#faf7f2">Static delivery</text>
     <text x="688" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d3d7ea">GitHub Pages deploy</text>
     <text x="688" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#d3d7ea">Sitemap and robots</text>
@@ -61,5 +61,5 @@
   </g>
 
   <line x1="40" y1="264" x2="840" y2="264" stroke="#e4ddd2" stroke-width="1"/>
-  <text x="40" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#6b7087">Every post publishes as HTML, a Markdown twin, an RSS entry, and a JSON Feed item from one file.</text>
+  <text x="40" y="286" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#6b7087">Every post publishes as HTML, a Markdown twin, an RSS entry, and a JSON Feed item from one file.</text>
 </svg>
