@@ -14,7 +14,9 @@ sources:
 ---
 # Hello, blog
 
-Posts get a byline, reading time, previous and next links, and related posts directly from the post layout. Behind that quiet reading surface sits a strict static build pipeline designed so every article stays legible, verifiable, and easy to archive years from now.
+Posts get a byline, reading time, previous/next links, and related posts from the post layout.
+
+Behind that quiet surface sits a strict static build pipeline so every article stays legible, verifiable, and easy to archive.
 
 ## One file, four publication formats
 
