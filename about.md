@@ -9,7 +9,9 @@ sources:
 ---
 # About
 
-Example Blog publishes long-form technical essays, notes, and occasional dispatches written directly in plain GitHub Flavored Markdown. Every article, feed, and metadata endpoint builds deterministically into static files with no database, no server-side session state, and no client framework required to read the text.
+Example Blog publishes technical essays, notes, and dispatches written in plain GitHub Flavored Markdown.
+
+Every article, feed, and metadata endpoint builds deterministically into static files—no database, no session state, and no client framework needed.
 
 > [!NOTE]
 > Example Blog is a neutral demonstration publication. Posts, author profiles, and dispatches illustrate editorial structure and publishing standards rather than real-world news events.
@@ -36,4 +38,6 @@ Example Blog publishes long-form technical essays, notes, and occasional dispatc
 
 ## Continue reading
 
-Start with [Hello, blog](/notes/2026/10/20/hello-blog/) for an overview of the four-stage publishing pipeline, or jump directly to the technical essays on [strict CSP](/notes/2026/11/04/strict-csp-for-static-blogs/) and [machine-readable feeds](/notes/2026/11/18/machine-readable-feeds-and-twins/).
+- [Hello, blog](/notes/2026/10/20/hello-blog/) — overview of the four-stage publishing pipeline.
+- [Strict CSP for static blogs](/notes/2026/11/04/strict-csp-for-static-blogs/) — locking down scripts and styles.
+- [Machine-readable feeds and twins](/notes/2026/11/18/machine-readable-feeds-and-twins/) — RSS, JSON Feed, and Markdown twins.
